@@ -265,3 +265,11 @@ footer .copy{margin-top:6px;font-size:13px;color:var(--cream-50)}
 .send select,.send input{font:inherit;font-size:17px;color:var(--cream);background:#232523;border:1px solid var(--cream-15);border-radius:var(--radius);height:52px;padding:0 12px;width:100%}
 .send .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .send .btn-wa{width:100%}
+
+/* captures d'écran : affichées entières */
+.art.contain img{object-fit:contain;padding:14px}
+.slide .art.contain img{height:60%;top:76px;bottom:auto;padding:0}
+.lg img[src$=".svg"]{height:36px}
+.slide .lg img[src$=".svg"]{height:30px}
+.slide .art.wide{background:#0d0e0d}
+.slide .art.wide img{height:auto;bottom:auto;top:70px}

@@ -13,8 +13,10 @@
 
   function build(i){
     var s = stories[i];
-    var art = s.img
-      ? '<div class="art t-' + s.theme + '"><img src="' + s.img + '" alt="" decoding="async"></div>'
+    var art = s.wide
+      ? '<div class="art wide t-' + s.theme + '"><img src="' + s.wide + '" alt="" decoding="async"></div>'
+      : s.img
+      ? '<div class="art t-' + s.theme + (s.contain ? ' contain" style="background:' + s.contain : '') + '"><img src="' + s.img + '" alt="" decoding="async"></div>'
       : '<div class="art t-' + s.theme + '">' + s.artInner + '</div>';
     var orgs = s.orgsHtml || "";
     stage.innerHTML =
@@ -23,7 +25,7 @@
       '<p class="what">' + s.what + '</p><p class="rl"><b>Mon rôle.</b> ' + s.roleShort + '</p>' + orgs +
       '<a class="btn btn-wa" href="' + waLink(s.wa) + '" target="_blank" rel="noopener">' + data.waIcon + 'En parler sur WhatsApp</a></div></div>';
     var n = stories[i + 1];
-    if (n && n.img) { var im = new Image(); im.src = n.img; }
+    if (n && (n.wide || n.img)) { var im = new Image(); im.src = n.wide || n.img; }
   }
 
   function renderBars(){
