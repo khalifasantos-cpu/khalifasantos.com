@@ -273,3 +273,62 @@ footer .copy{margin-top:6px;font-size:13px;color:var(--cream-50)}
 .slide .lg img[src$=".svg"]{height:30px}
 .slide .art.wide{background:#0d0e0d}
 .slide .art.wide img{height:auto;bottom:auto;top:70px}
+
+/* ===== v14 : stories sans chevauchement, logos en haut, vidéo, CTA explicites ===== */
+.btn-2l{min-height:64px;padding:10px 18px;text-align:left}
+.btn-2l span{display:flex;flex-direction:column;line-height:1.15}
+.btn-2l b{font-weight:600;font-size:17px}
+.btn-2l small{font-weight:500;font-size:13px;opacity:.72;margin-top:2px}
+.btn svg.i-fill{fill:currentColor;stroke:none}
+.btn svg.i-stroke{fill:none;stroke:currentColor;stroke-width:1.8}
+.btn-wa svg.i-fill{fill:var(--ink)}
+.btn-ink svg.i-fill{fill:var(--lime)}
+
+/* logos en haut des images */
+.ovl{position:absolute;z-index:2;top:12px;left:12px;right:12px;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none}
+.ovl .lg{height:44px;padding:6px 10px;box-shadow:0 2px 12px rgba(0,0,0,.28)}
+.ovl .lg img{max-height:32px;max-width:104px}
+.ovl .lg img[src$=".svg"]{height:32px}
+.proj .art::after{content:"";position:absolute;left:0;right:0;top:0;height:30%;background:linear-gradient(180deg,rgba(13,14,13,.35),rgba(13,14,13,0));pointer-events:none}
+.proj .art.has-video::after{display:none}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.open2{flex:none;display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:600;color:var(--lime);padding:7px 11px;border:1px solid var(--cream-15);border-radius:99px}
+.open2 svg{width:11px;height:11px;fill:var(--lime)}
+
+/* carte IYAL235 : visuel de charte + vidéo de Sabrina */
+.art.has-video{background:#F1E9D8}
+.art.has-video .vbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vframe{position:absolute;top:6%;right:6%;height:88%;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:5px solid #2C6B4C;background:#2C6B4C;box-shadow:0 14px 34px rgba(12,12,12,.28)}
+.vframe video{width:100%;height:100%;object-fit:cover;display:block}
+.vplay{position:absolute;top:10px;left:50%;transform:translateX(-50%);white-space:nowrap;display:flex;align-items:center;gap:6px;background:rgba(12,12,12,.72);color:#F1E9D8;font-size:11px;font-weight:600;padding:7px 10px;border-radius:99px}
+.vplay svg{width:10px;height:10px;fill:#A9CA4E}
+
+/* stories : image en haut, texte dessous sur fond plein */
+.slide{justify-content:flex-start;padding-top:calc(66px + env(safe-area-inset-top))}
+.slide .media{position:relative;flex:1 1 auto;min-height:0;overflow:hidden;background:#232523}
+.slide .media img,.slide .media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide .media.contain img,.slide .media.contain video{object-fit:contain}
+.slide .media.vid{background:#2C6B4C}
+.slide .media .art{position:absolute;inset:0}
+.slide .media .art .glyph{top:auto;bottom:8%;font-size:min(34vw,150px)}
+.slide .media .ovl{top:10px;left:12px}
+.slide .media .ovl .lg{height:38px}
+.slide .media .ovl .lg img{max-height:26px;max-width:90px}
+.slide .txt{flex:0 0 auto;background:#0d0e0d;padding:16px 20px calc(18px + env(safe-area-inset-bottom));pointer-events:none}
+.slide h3{font-size:clamp(26px,7.5vw,36px);margin:6px 0 8px}
+.slide .what{font-size:15px}
+.slide .rl{margin-top:8px;font-size:13.5px}
+.slide .btn{margin-top:12px}
+.slide .lnote{margin-top:8px}
+.snd{position:absolute;z-index:3;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;background:rgba(12,12,12,.75);color:#F1E9D8;font-size:13px;font-weight:600;padding:9px 13px;border-radius:99px}
+.snd svg{width:18px;height:18px;fill:#F1E9D8}
+.snd.on{background:#A9CA4E;color:#0C0C0C}
+.snd.on svg{fill:#0C0C0C}
+.bars i.vid b{animation:none;transition:width .25s linear}
+.vhead{background:none}
+/* correctifs v14 */
+.art .ovl .lg img,.slide .media .ovl .lg img{position:static;inset:auto;width:auto;height:auto;object-fit:contain}
+.art .ovl .lg img[src$=".svg"],.slide .media .ovl .lg img[src$=".svg"]{height:28px}
+.vframe{top:10%;height:80%}
+.snd{top:12px;bottom:auto}
+.viewer:focus{outline:none}
