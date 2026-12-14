@@ -24,3 +24,10 @@ jobs:
           path: .
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Attendre avant une seconde tentative
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - name: Seconde tentative de publication
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
