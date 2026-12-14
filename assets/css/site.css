@@ -332,3 +332,18 @@ footer .copy{margin-top:6px;font-size:13px;color:var(--cream-50)}
 .vframe{top:10%;height:80%}
 .snd{top:12px;bottom:auto}
 .viewer:focus{outline:none}
+/* affiche typographique nujum */
+.art.poster{background:var(--ink);container-type:size}
+.art.poster .bg-spine{right:5%;width:11%;background-image:url(../img/bogolan-orange.svg);opacity:1}
+.art.poster .pin{position:absolute;left:8%;right:22%;bottom:7%;top:26%;display:flex;flex-direction:column;justify-content:flex-end}
+.art.poster .p1{font-weight:500;color:var(--cream);font-size:7.2cqw;line-height:1.08;letter-spacing:-.01em}
+.art.poster .p2{font-weight:600;color:var(--lime);font-size:15cqw;line-height:.92;letter-spacing:-.045em;margin-top:.12em}
+.art.poster .pfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:9cqh;padding-top:3cqh;border-top:1px solid rgba(241,254,224,.22)}
+.art.poster .ptag{color:var(--terra);font-weight:600;font-size:4.1cqw;letter-spacing:.01em}
+.art.poster .plogo{position:static;width:auto;height:4.6cqw;min-height:16px;object-fit:contain}
+.face.pbub{background:var(--ink);display:flex;align-items:center;justify-content:center;text-align:center}
+.face.pbub span{color:var(--lime);font-weight:600;font-size:13px;line-height:1;letter-spacing:-.02em;padding:0 6px}
+.slide .art.poster .bg-spine{-webkit-mask-image:none;mask-image:none}
+.art.poster .pfoot{flex-direction:column;align-items:flex-start;gap:2.4cqh}
+.art.poster .ptag{white-space:nowrap;font-size:3.7cqw}
+.art.poster .p2{font-size:14cqw}

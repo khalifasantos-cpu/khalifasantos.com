@@ -21,7 +21,7 @@
     } else if (s.img) {
       media = '<div class="media' + (s.contain ? ' contain" style="background:' + s.contain : '') + '"><img src="' + s.img + '" alt="" decoding="async">' + ovl + '</div>';
     } else {
-      media = '<div class="media"><div class="art t-' + s.theme + '">' + s.artInner + '</div>' + ovl + '</div>';
+      media = '<div class="media"><div class="art t-' + s.theme + (s.poster ? ' poster' : '') + '">' + s.artInner + '</div>' + ovl + '</div>';
     }
     stage.innerHTML =
       '<div class="slide">' + media +
